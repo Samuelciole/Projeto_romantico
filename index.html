@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Para Você — Uma Surpresa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="hero-content">
+        <h1>Para você, meu amor</h1>
+        <p class="subtitle">Um pequeno presente feito com carinho.</p>
+        <div id="countdown" class="countdown">
+          <p class="countdown-text">Carta disponível em:</p>
+          <div class="countdown-timer">
+            <span id="days">00</span>d
+            <span id="hours">00</span>h
+            <span id="minutes">00</span>m
+            <span id="seconds">00</span>s
+          </div>
+        </div>
+        <button id="openLetter" class="btn primary" disabled>Ler minha carta</button>
+        <p id="blockMessage" class="block-message">A carta será liberada dia 06/11/2025</p>
+      </div>
+      <div class="hero-art">
+        <img src="assets/heart.svg" alt="Coração" class="heart"/>
+      </div>
+    </header>
+
+    <section class="notes">
+      <div class="note">
+        <h2>Por que eu te amo</h2>
+        <ul>
+          <li>Sua risada é minha melodia favorita.</li>
+          <li>Seu abraço me deixa em casa.</li>
+          <li>Você me inspira todos os dias.</li>
+        </ul>
+      </div>
+
+      <div class="note">
+        <h2>Planos juntos</h2>
+        <p>Juntar uma graninha para casar e conquistar nossas coisinha!</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-backdrop" id="backdrop"></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close" id="close">×</button>
+      <h3 id="modalTitle">Minha carta para você</h3>
+      <div class="letter" id="letter">
+        <!-- texto será animado via JS -->
+      </div>
+      <div class="modal-actions">
+        <button id="replay" class="btn">Rever</button>
+        <a href="#" id="download" class="btn primary">Salvar como lembrança</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
